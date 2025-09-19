@@ -1,0 +1,15 @@
+# config/banks.yaml
+banks:
+  ملی:
+    name: "بانک ملی ایران"
+    code: "010"
+    card_prefixes: ["6037", "6104", "6393"]
+    max_daily_limit: 50000000
+    transfer_fee: 0
+    
+  ملت:
+    name: "بانک ملت"
+    code: "012"
+    card_prefixes: ["6104", "6393", "6037"]
+    max_daily_limit: 50000000
+    transfer_fee: 0

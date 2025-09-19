@@ -1,0 +1,3 @@
+<code class="language-bash"># PostgreSQL
+    createdb banking_app
+    psql banking_app < database/schema.sql # Redis redis-server </code>

@@ -1,0 +1,12 @@
+POST /api/transfer
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "source_card_id": "123",
+  "destination_card": "6037991234567890",
+  "amount": 1000000,
+  "transfer_type": "card2card",
+  "auto_refund_time": 30,
+  "description": "انتقال وجه"
+}

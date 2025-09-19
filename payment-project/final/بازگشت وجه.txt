@@ -1,0 +1,8 @@
+POST /api/transfer/{id}/refund
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "refund_type": "immediate",
+  "description": "بازگشت وجه"
+}
