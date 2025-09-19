@@ -1,0 +1,16 @@
+<code>smart-banking-app/
+    ├── backend/ # سرور Python/Flask
+    │ ├── app.py # برنامه اصلی
+    │ ├── requirements.txt # وابستگی‌های Python
+    │ ├── Dockerfile # کانتینر Backend
+    │ └── database/ # اسکریپت‌های پایگاه داده
+    ├── frontend/ # اپلیکیشن React
+    │ ├── src/ # کدهای منبع
+    │ ├── package.json # وابستگی‌های JavaScript
+    │ └── Dockerfile # کانتینر Frontend
+    ├── mobile/ # اپلیکیشن Android
+    │ ├── app/ # کدهای اصلی
+    │ └── build.gradle # تنظیمات Gradle
+    ├── docker-compose.yml # تنظیمات Docker
+    ├── .env.example # نمونه متغیرهای محیطی
+    └── README.md # این فایل
